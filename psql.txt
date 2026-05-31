@@ -1,0 +1,11 @@
+\i etl_pipeline.sql
+
+Host name/address: dpg-d8e1htvavr4c7388ieug-a.virginia-postgres.render.com
+
+Port: 5432 (Default for PostgreSQL)
+
+Maintenance database: new_yto8
+
+Username: new_yto8_user
+
+Password: o2QnmkWJ78aYaOOAdiRbuEz0xvKCzlwT
